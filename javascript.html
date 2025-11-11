@@ -1,0 +1,14 @@
+// Efecto al presionar el botón "Inscríbete"
+document.getElementById("btnInscribete").addEventListener("click", () => {
+  alert("¡Gracias por tu interés! Un asesor se pondrá en contacto contigo pronto 💪");
+});
+
+// Animación de scroll suave
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href")).scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
